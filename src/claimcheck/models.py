@@ -51,6 +51,21 @@ class FrozenModel(BaseModel):
     model_config = ConfigDict(frozen=True, extra="forbid")
 
 
+class ExtractedItem(FrozenModel):
+    """An item the customer complains about, as named in their message."""
+
+    name: str
+    quantity: int = Field(gt=0)
+
+
+class Extraction(FrozenModel):
+    """A complaint read into fields. The rules work from this, never from the raw message."""
+
+    order_id_mentioned: str | None
+    issue_types: list[IssueType]
+    items: list[ExtractedItem]
+
+
 class OrderItem(FrozenModel):
     item_id: str
     name: str

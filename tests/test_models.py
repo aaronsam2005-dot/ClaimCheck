@@ -4,7 +4,7 @@ from decimal import Decimal
 import pytest
 from pydantic import ValidationError
 
-from claimcheck.models import ComplaintInput, Decision, Order
+from claimcheck.models import ComplaintInput, Decision, Extraction, Order
 
 
 def make_order(**overrides):
@@ -156,3 +156,36 @@ def test_decision_serialises_to_scorer_format():
         "reason_code": "ELIGIBLE",
         "order_id": "FD-1103",
     }
+
+
+def make_extraction(**overrides):
+    data = {
+        "order_id_mentioned": "FD-1103",
+        "issue_types": ["missing_item"],
+        "items": [{"name": "Boondi Raita", "quantity": 1}],
+    }
+    data.update(overrides)
+    return data
+
+
+def test_extraction_parses():
+    e = Extraction(**make_extraction())
+    assert e.issue_types == ["missing_item"]
+    assert e.items[0].name == "Boondi Raita"
+
+
+def test_extraction_allows_no_order_id_and_no_items():
+    e = Extraction(**make_extraction(order_id_mentioned=None, items=[], issue_types=["unclear"]))
+    assert e.order_id_mentioned is None
+    assert e.items == []
+
+
+def test_extraction_rejects_unknown_issue_type():
+    with pytest.raises(ValidationError):
+        Extraction(**make_extraction(issue_types=["cold_soup"]))
+
+
+@pytest.mark.parametrize("quantity", [0, -1])
+def test_extraction_rejects_non_positive_quantity(quantity):
+    with pytest.raises(ValidationError):
+        Extraction(**make_extraction(items=[{"name": "Raita", "quantity": quantity}]))

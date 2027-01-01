@@ -8,30 +8,19 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Literal
 
-from pydantic import Field, ValidationError
+from pydantic import ValidationError
 
 from claimcheck.data import DATASET_DIR
 from claimcheck.models import (
     Action,
     ComplaintInput,
+    Extraction,
     FrozenModel,
-    IssueType,
     Money,
     ReasonCode,
 )
 
 Split = Literal["dev", "holdout"]
-
-
-class ExtractedItem(FrozenModel):
-    name: str
-    quantity: int = Field(gt=0)
-
-
-class Extraction(FrozenModel):
-    order_id_mentioned: str | None
-    issue_types: list[IssueType]
-    items: list[ExtractedItem]
 
 
 class Expected(FrozenModel):
