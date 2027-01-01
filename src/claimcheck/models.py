@@ -34,26 +34,38 @@ def _parse_money(value: Any) -> Decimal:
 
 Money = Annotated[Decimal, BeforeValidator(_parse_money)]
 
+Action = Literal["AUTO_REFUND", "APPROVAL_REFUND", "ESCALATE", "DENY", "ASK_CUSTOMER", "INFORM"]
+ReasonCode = Literal[
+    "SAFETY", "OUT_OF_SCOPE", "NOT_YOUR_ORDER", "NEED_INFO", "ALREADY_REFUNDED",
+    "OUTSIDE_WINDOW", "ON_THE_WAY", "STUCK_ORDER", "EVIDENCE_CONFLICT",
+    "ITEM_NOT_IN_ORDER", "WITHIN_GRACE", "QUALITY_REVIEW", "NEED_PHOTO",
+    "REPEAT_CLAIMS", "ELIGIBLE", "ABOVE_LIMIT",
+]
+IssueType = Literal[
+    "missing_item", "not_delivered", "late", "wrong_item",
+    "spilled_damaged", "safety", "quality", "out_of_scope", "unclear",
+]
 
-class _Frozen(BaseModel):
+
+class FrozenModel(BaseModel):
     model_config = ConfigDict(frozen=True, extra="forbid")
 
 
-class OrderItem(_Frozen):
+class OrderItem(FrozenModel):
     item_id: str
     name: str
     unit_price: Money
     quantity: int = Field(gt=0)
 
 
-class Refund(_Frozen):
+class Refund(FrozenModel):
     """An earlier refund on an order. item_id is None when the whole order was refunded."""
 
     item_id: str | None
     amount: Money
 
 
-class Order(_Frozen):
+class Order(FrozenModel):
     order_id: str
     customer_id: str
     restaurant: str
@@ -76,19 +88,19 @@ class Order(_Frozen):
         return self
 
 
-class Claim(_Frozen):
+class Claim(FrozenModel):
     """One earlier refund claim by a customer (used for the R14 30-day check)."""
 
     claim_id: str
     date: date
 
 
-class Customer(_Frozen):
+class Customer(FrozenModel):
     customer_id: str
     refund_claims: list[Claim]
 
 
-class ComplaintInput(_Frozen):
+class ComplaintInput(FrozenModel):
     """What the agent is allowed to see. The expected answer is deliberately not here."""
 
     session_customer_id: str
