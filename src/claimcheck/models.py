@@ -107,3 +107,24 @@ class ComplaintInput(FrozenModel):
     message: str
     photo_attached: bool
     received_at: AwareDatetime
+
+
+_MONEY_ACTIONS = ("AUTO_REFUND", "APPROVAL_REFUND")
+
+
+class Decision(FrozenModel):
+    """The policy engine's verdict on one complaint (the fields of a scorer prediction line)."""
+
+    action: Action
+    refund_amount: Money
+    reason_code: ReasonCode
+    order_id: str | None
+
+    @model_validator(mode="after")
+    def _amount_matches_action(self) -> Self:
+        pays = self.action in _MONEY_ACTIONS
+        if pays and self.refund_amount <= 0:
+            raise ValueError(f"{self.action} needs a refund amount above zero")
+        if not pays and self.refund_amount != 0:
+            raise ValueError(f"{self.action} must have a refund amount of 0.00")
+        return self

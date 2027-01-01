@@ -17,6 +17,7 @@ Small things we chose to leave for later, and decisions we have already made.
 | `Order` validator: `total == sum(unit_price * quantity)` (true for all 117 orders today). | Any time |
 | A loader that reads only `input` and never parses `expected`, for a stricter agent-side separation. | Building the agent runner |
 | `Decision` and extracted-complaint ("facts") models: the output and input of the rules. | Right before R1 |
+| `Decision` check that `reason_code` fits `action` (the policy table ties each code to exactly one action). | After R1–R16 exist |
 | Explicit `select` list under `[tool.ruff]`. Rules such as TRY and FURB are on from a config outside the repo. | Before CI |
 
 ## Holdout exposure
