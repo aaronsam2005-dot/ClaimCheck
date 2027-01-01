@@ -1,0 +1,97 @@
+"""Typed data models for orders, customers and complaints.
+
+Money is Decimal (rupees, 2 dp). Floats are rejected. Conversion to integer
+paise happens at the database boundary, not here.
+"""
+from __future__ import annotations
+
+from datetime import date
+from decimal import Decimal, InvalidOperation
+from typing import Annotated, Any, Literal, Self
+
+from pydantic import AwareDatetime, BaseModel, BeforeValidator, ConfigDict, Field, model_validator
+
+_TWO_DP = Decimal("0.01")
+
+
+def _parse_money(value: Any) -> Decimal:
+    """Turn a string or int into a non-negative Decimal with at most 2 decimal places."""
+    if isinstance(value, (float, bool)):
+        # Pydantic only converts ValueError into ValidationError, so TypeError (TRY004) is wrong here.
+        raise ValueError("money must be a string or int, never a float or bool")  # noqa: TRY004
+    try:
+        amount = Decimal(value)
+    except (InvalidOperation, TypeError, ValueError):
+        raise ValueError(f"not a valid money amount: {value!r}") from None
+    if not amount.is_finite():
+        raise ValueError(f"money must be finite: {value!r}")
+    if amount != amount.quantize(_TWO_DP):
+        raise ValueError(f"money has more than 2 decimal places: {value!r}")
+    if amount < 0:
+        raise ValueError(f"money cannot be negative: {value!r}")
+    return amount.quantize(_TWO_DP)
+
+
+Money = Annotated[Decimal, BeforeValidator(_parse_money)]
+
+
+class _Frozen(BaseModel):
+    model_config = ConfigDict(frozen=True, extra="forbid")
+
+
+class OrderItem(_Frozen):
+    item_id: str
+    name: str
+    unit_price: Money
+    quantity: int = Field(gt=0)
+
+
+class Refund(_Frozen):
+    """An earlier refund on an order. item_id is None when the whole order was refunded."""
+
+    item_id: str | None
+    amount: Money
+
+
+class Order(_Frozen):
+    order_id: str
+    customer_id: str
+    restaurant: str
+    items: list[OrderItem] = Field(min_length=1)
+    total: Money
+    status: Literal["delivered", "out_for_delivery"]
+    placed_at: AwareDatetime
+    promised_at: AwareDatetime
+    delivered_at: AwareDatetime | None
+    otp_verified: bool
+    delivery_photo: bool
+    refunds: list[Refund]
+
+    @model_validator(mode="after")
+    def _delivered_at_matches_status(self) -> Self:
+        if self.status == "delivered" and self.delivered_at is None:
+            raise ValueError("a delivered order must have delivered_at")
+        if self.status == "out_for_delivery" and self.delivered_at is not None:
+            raise ValueError("an order out for delivery must not have delivered_at")
+        return self
+
+
+class Claim(_Frozen):
+    """One earlier refund claim by a customer (used for the R14 30-day check)."""
+
+    claim_id: str
+    date: date
+
+
+class Customer(_Frozen):
+    customer_id: str
+    refund_claims: list[Claim]
+
+
+class ComplaintInput(_Frozen):
+    """What the agent is allowed to see. The expected answer is deliberately not here."""
+
+    session_customer_id: str
+    message: str
+    photo_attached: bool
+    received_at: AwareDatetime
