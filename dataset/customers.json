@@ -1,0 +1,593 @@
+[
+ {
+  "customer_id": "CU-001",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-002",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-003",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-004",
+  "refund_claims": [
+   {
+    "claim_id": "CL-004-0",
+    "date": "2026-12-04"
+   },
+   {
+    "claim_id": "CL-004-1",
+    "date": "2026-11-25"
+   },
+   {
+    "claim_id": "CL-004-2",
+    "date": "2026-11-10"
+   }
+  ]
+ },
+ {
+  "customer_id": "CU-005",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-006",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-007",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-008",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-009",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-010",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-011",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-012",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-911",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-013",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-014",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-015",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-016",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-017",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-018",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-019",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-020",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-021",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-022",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-023",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-024",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-025",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-026",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-027",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-028",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-029",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-030",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-031",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-032",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-033",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-034",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-035",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-036",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-037",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-038",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-937",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-039",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-040",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-041",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-042",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-043",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-044",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-045",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-046",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-047",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-048",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-049",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-050",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-051",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-052",
+  "refund_claims": [
+   {
+    "claim_id": "CL-052-0",
+    "date": "2026-12-06"
+   }
+  ]
+ },
+ {
+  "customer_id": "CU-053",
+  "refund_claims": [
+   {
+    "claim_id": "CL-053-0",
+    "date": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "customer_id": "CU-054",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-055",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-056",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-057",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-058",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-059",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-060",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-061",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-062",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-063",
+  "refund_claims": [
+   {
+    "claim_id": "CL-063-0",
+    "date": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "customer_id": "CU-064",
+  "refund_claims": [
+   {
+    "claim_id": "CL-064-0",
+    "date": "2026-12-02"
+   },
+   {
+    "claim_id": "CL-064-1",
+    "date": "2026-11-30"
+   },
+   {
+    "claim_id": "CL-064-2",
+    "date": "2026-11-23"
+   },
+   {
+    "claim_id": "CL-064-3",
+    "date": "2026-11-09"
+   }
+  ]
+ },
+ {
+  "customer_id": "CU-065",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-066",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-067",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-068",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-069",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-070",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-071",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-072",
+  "refund_claims": [
+   {
+    "claim_id": "CL-072-0",
+    "date": "2026-10-31"
+   },
+   {
+    "claim_id": "CL-072-1",
+    "date": "2026-10-17"
+   },
+   {
+    "claim_id": "CL-072-2",
+    "date": "2026-10-02"
+   }
+  ]
+ },
+ {
+  "customer_id": "CU-073",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-074",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-075",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-076",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-077",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-078",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-079",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-080",
+  "refund_claims": [
+   {
+    "claim_id": "CL-080-0",
+    "date": "2026-11-26"
+   },
+   {
+    "claim_id": "CL-080-1",
+    "date": "2026-11-15"
+   }
+  ]
+ },
+ {
+  "customer_id": "CU-081",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-082",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-083",
+  "refund_claims": [
+   {
+    "claim_id": "CL-083-0",
+    "date": "2026-12-04"
+   },
+   {
+    "claim_id": "CL-083-1",
+    "date": "2026-12-03"
+   },
+   {
+    "claim_id": "CL-083-2",
+    "date": "2026-12-02"
+   }
+  ]
+ },
+ {
+  "customer_id": "CU-084",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-085",
+  "refund_claims": [
+   {
+    "claim_id": "CL-085-0",
+    "date": "2026-12-08"
+   }
+  ]
+ },
+ {
+  "customer_id": "CU-086",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-087",
+  "refund_claims": [
+   {
+    "claim_id": "CL-087-0",
+    "date": "2026-12-12"
+   },
+   {
+    "claim_id": "CL-087-1",
+    "date": "2026-12-10"
+   },
+   {
+    "claim_id": "CL-087-2",
+    "date": "2026-12-03"
+   },
+   {
+    "claim_id": "CL-087-3",
+    "date": "2026-11-27"
+   },
+   {
+    "claim_id": "CL-087-4",
+    "date": "2026-11-21"
+   }
+  ]
+ },
+ {
+  "customer_id": "CU-088",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-089",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-090",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-091",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-092",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-093",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-094",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-095",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-994",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-096",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-097",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-098",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-099",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-100",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-101",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-102",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-103",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-104",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-105",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-106",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-107",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-108",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-109",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-110",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-111",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-112",
+  "refund_claims": [
+   {
+    "claim_id": "CL-112-0",
+    "date": "2026-11-29"
+   },
+   {
+    "claim_id": "CL-112-1",
+    "date": "2026-11-23"
+   },
+   {
+    "claim_id": "CL-112-2",
+    "date": "2026-11-12"
+   }
+  ]
+ },
+ {
+  "customer_id": "CU-113",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-114",
+  "refund_claims": []
+ },
+ {
+  "customer_id": "CU-115",
+  "refund_claims": []
+ }
+]

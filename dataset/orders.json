@@ -1,0 +1,2725 @@
+[
+ {
+  "order_id": "FD-1001",
+  "customer_id": "CU-001",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Soup",
+    "unit_price": "110.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Salad",
+    "unit_price": "160.00",
+    "quantity": 1
+   }
+  ],
+  "total": "270.00",
+  "status": "delivered",
+  "placed_at": "2026-12-12T13:39:00+05:30",
+  "promised_at": "2026-12-12T14:19:00+05:30",
+  "delivered_at": "2026-12-12T14:14:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1002",
+  "customer_id": "CU-002",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Dal Tadka",
+    "unit_price": "190.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Rice",
+    "unit_price": "120.00",
+    "quantity": 1
+   }
+  ],
+  "total": "310.00",
+  "status": "delivered",
+  "placed_at": "2026-12-07T15:08:00+05:30",
+  "promised_at": "2026-12-07T15:48:00+05:30",
+  "delivered_at": "2026-12-07T15:48:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1003",
+  "customer_id": "CU-003",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Paneer Tikka",
+    "unit_price": "250.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Roti",
+    "unit_price": "25.00",
+    "quantity": 2
+   }
+  ],
+  "total": "300.00",
+  "status": "delivered",
+  "placed_at": "2026-12-16T12:10:00+05:30",
+  "promised_at": "2026-12-16T12:50:00+05:30",
+  "delivered_at": "2026-12-16T12:58:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1004",
+  "customer_id": "CU-004",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "420.00",
+    "quantity": 1
+   }
+  ],
+  "total": "420.00",
+  "status": "delivered",
+  "placed_at": "2026-12-09T13:52:00+05:30",
+  "promised_at": "2026-12-09T14:32:00+05:30",
+  "delivered_at": "2026-12-09T15:22:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1005",
+  "customer_id": "CU-005",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Coke 500ml",
+    "unit_price": "60.00",
+    "quantity": 2
+   },
+   {
+    "item_id": "I2",
+    "name": "Chicken Pizza",
+    "unit_price": "399.00",
+    "quantity": 1
+   }
+  ],
+  "total": "519.00",
+  "status": "delivered",
+  "placed_at": "2026-12-14T16:43:00+05:30",
+  "promised_at": "2026-12-14T17:23:00+05:30",
+  "delivered_at": "2026-12-14T17:31:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1006",
+  "customer_id": "CU-006",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "500.00",
+    "quantity": 1
+   }
+  ],
+  "total": "500.00",
+  "status": "delivered",
+  "placed_at": "2026-12-03T13:09:00+05:30",
+  "promised_at": "2026-12-03T13:49:00+05:30",
+  "delivered_at": "2026-12-03T14:14:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1007",
+  "customer_id": "CU-007",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Garlic Naan",
+    "unit_price": "75.00",
+    "quantity": 2
+   },
+   {
+    "item_id": "I2",
+    "name": "Kadai Paneer",
+    "unit_price": "270.00",
+    "quantity": 1
+   }
+  ],
+  "total": "420.00",
+  "status": "delivered",
+  "placed_at": "2026-12-16T20:11:00+05:30",
+  "promised_at": "2026-12-16T20:51:00+05:30",
+  "delivered_at": "2026-12-16T20:54:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1008",
+  "customer_id": "CU-008",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "280.00",
+    "quantity": 1
+   }
+  ],
+  "total": "280.00",
+  "status": "out_for_delivery",
+  "placed_at": "2026-12-05T17:34:00+05:30",
+  "promised_at": "2026-12-05T18:14:00+05:30",
+  "delivered_at": null,
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1009",
+  "customer_id": "CU-009",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "233.00",
+    "quantity": 1
+   }
+  ],
+  "total": "233.00",
+  "status": "delivered",
+  "placed_at": "2026-12-19T16:08:00+05:30",
+  "promised_at": "2026-12-19T16:48:00+05:30",
+  "delivered_at": "2026-12-19T17:28:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1010",
+  "customer_id": "CU-010",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Paneer Butter Masala",
+    "unit_price": "260.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Gulab Jamun",
+    "unit_price": "90.00",
+    "quantity": 1
+   }
+  ],
+  "total": "350.00",
+  "status": "delivered",
+  "placed_at": "2026-12-13T17:25:00+05:30",
+  "promised_at": "2026-12-13T18:05:00+05:30",
+  "delivered_at": "2026-12-13T18:13:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1011",
+  "customer_id": "CU-011",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "380.00",
+    "quantity": 1
+   }
+  ],
+  "total": "380.00",
+  "status": "delivered",
+  "placed_at": "2026-12-13T11:12:00+05:30",
+  "promised_at": "2026-12-13T11:52:00+05:30",
+  "delivered_at": "2026-12-13T13:02:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1012",
+  "customer_id": "CU-911",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "390.00",
+    "quantity": 1
+   }
+  ],
+  "total": "390.00",
+  "status": "delivered",
+  "placed_at": "2026-12-06T12:21:00+05:30",
+  "promised_at": "2026-12-06T13:01:00+05:30",
+  "delivered_at": "2026-12-06T12:56:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1013",
+  "customer_id": "CU-013",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "240.00",
+    "quantity": 1
+   }
+  ],
+  "total": "240.00",
+  "status": "out_for_delivery",
+  "placed_at": "2026-12-19T13:34:00+05:30",
+  "promised_at": "2026-12-19T14:14:00+05:30",
+  "delivered_at": null,
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1014",
+  "customer_id": "CU-014",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Oreo Milkshake",
+    "unit_price": "180.00",
+    "quantity": 1
+   }
+  ],
+  "total": "180.00",
+  "status": "delivered",
+  "placed_at": "2026-12-20T11:04:00+05:30",
+  "promised_at": "2026-12-20T11:44:00+05:30",
+  "delivered_at": "2026-12-20T11:44:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1015",
+  "customer_id": "CU-015",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Combo Box",
+    "unit_price": "600.00",
+    "quantity": 1
+   }
+  ],
+  "total": "600.00",
+  "status": "delivered",
+  "placed_at": "2026-12-05T15:22:00+05:30",
+  "promised_at": "2026-12-05T16:02:00+05:30",
+  "delivered_at": "2026-12-05T16:05:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1016",
+  "customer_id": "CU-016",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Caesar Salad",
+    "unit_price": "240.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Lemonade",
+    "unit_price": "90.00",
+    "quantity": 1
+   }
+  ],
+  "total": "330.00",
+  "status": "delivered",
+  "placed_at": "2026-12-04T18:29:00+05:30",
+  "promised_at": "2026-12-04T19:09:00+05:30",
+  "delivered_at": "2026-12-04T19:17:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1017",
+  "customer_id": "CU-017",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Tandoori Chicken Platter",
+    "unit_price": "520.00",
+    "quantity": 1
+   }
+  ],
+  "total": "520.00",
+  "status": "delivered",
+  "placed_at": "2026-12-03T13:06:00+05:30",
+  "promised_at": "2026-12-03T13:46:00+05:30",
+  "delivered_at": "2026-12-03T13:49:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1018",
+  "customer_id": "CU-018",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Paneer Tikka Platter",
+    "unit_price": "301.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Roti",
+    "unit_price": "20.00",
+    "quantity": 4
+   }
+  ],
+  "total": "381.00",
+  "status": "delivered",
+  "placed_at": "2026-12-06T19:01:00+05:30",
+  "promised_at": "2026-12-06T19:41:00+05:30",
+  "delivered_at": "2026-12-06T19:41:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1019",
+  "customer_id": "CU-019",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "480.00",
+    "quantity": 1
+   }
+  ],
+  "total": "480.00",
+  "status": "delivered",
+  "placed_at": "2026-12-05T19:58:00+05:30",
+  "promised_at": "2026-12-05T20:38:00+05:30",
+  "delivered_at": "2026-12-05T20:33:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1020",
+  "customer_id": "CU-020",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "400.00",
+    "quantity": 1
+   }
+  ],
+  "total": "400.00",
+  "status": "delivered",
+  "placed_at": "2026-12-10T12:44:00+05:30",
+  "promised_at": "2026-12-10T13:24:00+05:30",
+  "delivered_at": "2026-12-10T13:55:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1021",
+  "customer_id": "CU-021",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "340.00",
+    "quantity": 1
+   }
+  ],
+  "total": "340.00",
+  "status": "delivered",
+  "placed_at": "2026-12-06T16:49:00+05:30",
+  "promised_at": "2026-12-06T17:29:00+05:30",
+  "delivered_at": "2026-12-06T18:34:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1022",
+  "customer_id": "CU-022",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Kebab Box",
+    "unit_price": "460.00",
+    "quantity": 1
+   }
+  ],
+  "total": "460.00",
+  "status": "delivered",
+  "placed_at": "2026-12-17T16:40:00+05:30",
+  "promised_at": "2026-12-17T17:20:00+05:30",
+  "delivered_at": "2026-12-17T17:20:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": true,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1023",
+  "customer_id": "CU-023",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Veg Momos",
+    "unit_price": "130.00",
+    "quantity": 1
+   }
+  ],
+  "total": "130.00",
+  "status": "delivered",
+  "placed_at": "2026-12-08T17:47:00+05:30",
+  "promised_at": "2026-12-08T18:27:00+05:30",
+  "delivered_at": "2026-12-08T18:27:00+05:30",
+  "otp_verified": true,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1024",
+  "customer_id": "CU-024",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Aloo Paratha",
+    "unit_price": "120.00",
+    "quantity": 1
+   }
+  ],
+  "total": "120.00",
+  "status": "delivered",
+  "placed_at": "2026-12-16T16:46:00+05:30",
+  "promised_at": "2026-12-16T17:26:00+05:30",
+  "delivered_at": "2026-12-16T17:21:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1025",
+  "customer_id": "CU-025",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Pepperoni Pizza",
+    "unit_price": "459.00",
+    "quantity": 1
+   }
+  ],
+  "total": "459.00",
+  "status": "delivered",
+  "placed_at": "2026-12-16T15:12:00+05:30",
+  "promised_at": "2026-12-16T15:52:00+05:30",
+  "delivered_at": "2026-12-16T15:55:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1026",
+  "customer_id": "CU-026",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Butter Naan",
+    "unit_price": "55.00",
+    "quantity": 2
+   },
+   {
+    "item_id": "I2",
+    "name": "Dal Makhani",
+    "unit_price": "240.00",
+    "quantity": 1
+   }
+  ],
+  "total": "350.00",
+  "status": "delivered",
+  "placed_at": "2026-12-12T12:14:00+05:30",
+  "promised_at": "2026-12-12T12:54:00+05:30",
+  "delivered_at": "2026-12-12T12:49:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1027",
+  "customer_id": "CU-027",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Mixed Grill",
+    "unit_price": "560.00",
+    "quantity": 1
+   }
+  ],
+  "total": "560.00",
+  "status": "delivered",
+  "placed_at": "2026-12-07T16:13:00+05:30",
+  "promised_at": "2026-12-07T16:53:00+05:30",
+  "delivered_at": "2026-12-07T17:01:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1028",
+  "customer_id": "CU-028",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Veg Burger",
+    "unit_price": "149.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Peri Peri Fries",
+    "unit_price": "119.00",
+    "quantity": 1
+   }
+  ],
+  "total": "268.00",
+  "status": "delivered",
+  "placed_at": "2026-12-01T18:58:00+05:30",
+  "promised_at": "2026-12-01T19:38:00+05:30",
+  "delivered_at": "2026-12-01T19:41:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1029",
+  "customer_id": "CU-029",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "520.00",
+    "quantity": 1
+   }
+  ],
+  "total": "520.00",
+  "status": "out_for_delivery",
+  "placed_at": "2026-12-04T17:50:00+05:30",
+  "promised_at": "2026-12-04T18:30:00+05:30",
+  "delivered_at": null,
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1030",
+  "customer_id": "CU-030",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Coke",
+    "unit_price": "60.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Meal Combo",
+    "unit_price": "500.00",
+    "quantity": 1
+   }
+  ],
+  "total": "560.00",
+  "status": "delivered",
+  "placed_at": "2026-12-06T17:50:00+05:30",
+  "promised_at": "2026-12-06T18:30:00+05:30",
+  "delivered_at": "2026-12-06T19:10:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1031",
+  "customer_id": "CU-031",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "450.00",
+    "quantity": 1
+   }
+  ],
+  "total": "450.00",
+  "status": "delivered",
+  "placed_at": "2026-12-15T17:47:00+05:30",
+  "promised_at": "2026-12-15T18:27:00+05:30",
+  "delivered_at": "2026-12-15T19:27:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1032",
+  "customer_id": "CU-032",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Garlic Bread",
+    "unit_price": "140.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Pasta",
+    "unit_price": "220.00",
+    "quantity": 1
+   }
+  ],
+  "total": "360.00",
+  "status": "delivered",
+  "placed_at": "2026-12-05T11:09:00+05:30",
+  "promised_at": "2026-12-05T11:49:00+05:30",
+  "delivered_at": "2026-12-05T13:09:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1033",
+  "customer_id": "CU-033",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Family Meal",
+    "unit_price": "799.00",
+    "quantity": 1
+   }
+  ],
+  "total": "799.00",
+  "status": "delivered",
+  "placed_at": "2026-12-20T18:42:00+05:30",
+  "promised_at": "2026-12-20T19:22:00+05:30",
+  "delivered_at": "2026-12-20T19:25:00+05:30",
+  "otp_verified": true,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1034",
+  "customer_id": "CU-034",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Family Chicken Bucket",
+    "unit_price": "649.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Pepsi 1L",
+    "unit_price": "90.00",
+    "quantity": 1
+   }
+  ],
+  "total": "739.00",
+  "status": "delivered",
+  "placed_at": "2026-12-18T13:01:00+05:30",
+  "promised_at": "2026-12-18T13:41:00+05:30",
+  "delivered_at": "2026-12-18T13:36:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1035",
+  "customer_id": "CU-035",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Chocolate Truffle Cake",
+    "unit_price": "750.00",
+    "quantity": 1
+   }
+  ],
+  "total": "750.00",
+  "status": "delivered",
+  "placed_at": "2026-12-05T17:55:00+05:30",
+  "promised_at": "2026-12-05T18:35:00+05:30",
+  "delivered_at": "2026-12-05T18:35:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1036",
+  "customer_id": "CU-036",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Butter Chicken",
+    "unit_price": "380.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Butter Naan",
+    "unit_price": "55.00",
+    "quantity": 3
+   }
+  ],
+  "total": "545.00",
+  "status": "delivered",
+  "placed_at": "2026-12-09T14:18:00+05:30",
+  "promised_at": "2026-12-09T14:58:00+05:30",
+  "delivered_at": "2026-12-09T14:58:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1037",
+  "customer_id": "CU-037",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "610.00",
+    "quantity": 1
+   }
+  ],
+  "total": "610.00",
+  "status": "out_for_delivery",
+  "placed_at": "2026-12-09T19:26:00+05:30",
+  "promised_at": "2026-12-09T20:06:00+05:30",
+  "delivered_at": null,
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1038",
+  "customer_id": "CU-937",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "390.00",
+    "quantity": 1
+   }
+  ],
+  "total": "390.00",
+  "status": "delivered",
+  "placed_at": "2026-12-12T18:42:00+05:30",
+  "promised_at": "2026-12-12T19:22:00+05:30",
+  "delivered_at": "2026-12-12T19:30:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1039",
+  "customer_id": "CU-039",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Biryani Feast",
+    "unit_price": "950.00",
+    "quantity": 1
+   }
+  ],
+  "total": "950.00",
+  "status": "delivered",
+  "placed_at": "2026-12-18T13:33:00+05:30",
+  "promised_at": "2026-12-18T14:13:00+05:30",
+  "delivered_at": "2026-12-18T14:08:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1040",
+  "customer_id": "CU-040",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Pad Thai",
+    "unit_price": "330.00",
+    "quantity": 1
+   }
+  ],
+  "total": "330.00",
+  "status": "delivered",
+  "placed_at": "2026-12-20T11:49:00+05:30",
+  "promised_at": "2026-12-20T12:29:00+05:30",
+  "delivered_at": "2026-12-20T12:29:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1041",
+  "customer_id": "CU-041",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Paneer Kathi Roll",
+    "unit_price": "170.00",
+    "quantity": 1
+   }
+  ],
+  "total": "170.00",
+  "status": "delivered",
+  "placed_at": "2026-12-16T20:46:00+05:30",
+  "promised_at": "2026-12-16T21:26:00+05:30",
+  "delivered_at": "2026-12-16T21:21:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1042",
+  "customer_id": "CU-042",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "310.00",
+    "quantity": 1
+   }
+  ],
+  "total": "310.00",
+  "status": "out_for_delivery",
+  "placed_at": "2026-12-11T19:33:00+05:30",
+  "promised_at": "2026-12-11T20:13:00+05:30",
+  "delivered_at": null,
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1043",
+  "customer_id": "CU-043",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Party Pizza Combo",
+    "unit_price": "1199.00",
+    "quantity": 1
+   }
+  ],
+  "total": "1199.00",
+  "status": "delivered",
+  "placed_at": "2026-12-18T11:15:00+05:30",
+  "promised_at": "2026-12-18T11:55:00+05:30",
+  "delivered_at": "2026-12-18T11:55:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1044",
+  "customer_id": "CU-044",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Poha",
+    "unit_price": "80.00",
+    "quantity": 1
+   }
+  ],
+  "total": "80.00",
+  "status": "delivered",
+  "placed_at": "2026-12-04T19:28:00+05:30",
+  "promised_at": "2026-12-04T20:08:00+05:30",
+  "delivered_at": "2026-12-04T20:03:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1045",
+  "customer_id": "CU-045",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Fish Curry Meal",
+    "unit_price": "330.00",
+    "quantity": 1
+   }
+  ],
+  "total": "330.00",
+  "status": "delivered",
+  "placed_at": "2026-12-11T20:32:00+05:30",
+  "promised_at": "2026-12-11T21:12:00+05:30",
+  "delivered_at": "2026-12-11T21:12:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1046",
+  "customer_id": "CU-046",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Prawn Curry",
+    "unit_price": "420.00",
+    "quantity": 1
+   }
+  ],
+  "total": "420.00",
+  "status": "delivered",
+  "placed_at": "2026-12-17T19:51:00+05:30",
+  "promised_at": "2026-12-17T20:31:00+05:30",
+  "delivered_at": "2026-12-17T20:39:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1047",
+  "customer_id": "CU-047",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "200.00",
+    "quantity": 1
+   }
+  ],
+  "total": "200.00",
+  "status": "delivered",
+  "placed_at": "2026-12-17T15:59:00+05:30",
+  "promised_at": "2026-12-17T16:39:00+05:30",
+  "delivered_at": "2026-12-17T17:40:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1048",
+  "customer_id": "CU-048",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "250.00",
+    "quantity": 1
+   }
+  ],
+  "total": "250.00",
+  "status": "delivered",
+  "placed_at": "2026-12-14T12:25:00+05:30",
+  "promised_at": "2026-12-14T13:05:00+05:30",
+  "delivered_at": "2026-12-14T13:15:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1049",
+  "customer_id": "CU-049",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Ladoo Box",
+    "unit_price": "250.00",
+    "quantity": 1
+   }
+  ],
+  "total": "250.00",
+  "status": "delivered",
+  "placed_at": "2026-12-08T17:04:00+05:30",
+  "promised_at": "2026-12-08T17:44:00+05:30",
+  "delivered_at": "2026-12-08T17:44:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1050",
+  "customer_id": "CU-050",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Veg Curry",
+    "unit_price": "220.00",
+    "quantity": 1
+   }
+  ],
+  "total": "220.00",
+  "status": "delivered",
+  "placed_at": "2026-12-04T13:45:00+05:30",
+  "promised_at": "2026-12-04T14:25:00+05:30",
+  "delivered_at": "2026-12-04T14:28:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1051",
+  "customer_id": "CU-051",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Noodle Bowl",
+    "unit_price": "230.00",
+    "quantity": 1
+   }
+  ],
+  "total": "230.00",
+  "status": "delivered",
+  "placed_at": "2026-12-05T18:14:00+05:30",
+  "promised_at": "2026-12-05T18:54:00+05:30",
+  "delivered_at": "2026-12-05T18:49:00+05:30",
+  "otp_verified": true,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1052",
+  "customer_id": "CU-052",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Kheer",
+    "unit_price": "90.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Thali",
+    "unit_price": "220.00",
+    "quantity": 1
+   }
+  ],
+  "total": "310.00",
+  "status": "delivered",
+  "placed_at": "2026-12-06T14:10:00+05:30",
+  "promised_at": "2026-12-06T14:50:00+05:30",
+  "delivered_at": "2026-12-06T14:58:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": [
+   {
+    "item_id": "I1",
+    "amount": "90.00"
+   }
+  ]
+ },
+ {
+  "order_id": "FD-1053",
+  "customer_id": "CU-053",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Mysore Dosa",
+    "unit_price": "150.00",
+    "quantity": 1
+   }
+  ],
+  "total": "150.00",
+  "status": "delivered",
+  "placed_at": "2026-12-11T17:12:00+05:30",
+  "promised_at": "2026-12-11T17:52:00+05:30",
+  "delivered_at": "2026-12-11T17:55:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": [
+   {
+    "item_id": "I1",
+    "amount": "150.00"
+   }
+  ]
+ },
+ {
+  "order_id": "FD-1054",
+  "customer_id": "CU-054",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Schezwan Noodles",
+    "unit_price": "210.00",
+    "quantity": 1
+   }
+  ],
+  "total": "210.00",
+  "status": "delivered",
+  "placed_at": "2026-12-12T11:21:00+05:30",
+  "promised_at": "2026-12-12T12:01:00+05:30",
+  "delivered_at": "2026-12-12T12:09:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1055",
+  "customer_id": "CU-055",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Rajma Chawal",
+    "unit_price": "180.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Buttermilk",
+    "unit_price": "40.00",
+    "quantity": 1
+   }
+  ],
+  "total": "220.00",
+  "status": "delivered",
+  "placed_at": "2026-12-13T16:33:00+05:30",
+  "promised_at": "2026-12-13T17:13:00+05:30",
+  "delivered_at": "2026-12-13T17:16:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1056",
+  "customer_id": "CU-056",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Cold Coffee",
+    "unit_price": "140.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Club Sandwich",
+    "unit_price": "220.00",
+    "quantity": 1
+   }
+  ],
+  "total": "360.00",
+  "status": "delivered",
+  "placed_at": "2026-12-04T14:56:00+05:30",
+  "promised_at": "2026-12-04T15:36:00+05:30",
+  "delivered_at": "2026-12-04T15:31:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1057",
+  "customer_id": "CU-057",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "300.00",
+    "quantity": 1
+   }
+  ],
+  "total": "300.00",
+  "status": "delivered",
+  "placed_at": "2026-12-09T11:57:00+05:30",
+  "promised_at": "2026-12-09T12:37:00+05:30",
+  "delivered_at": "2026-12-09T13:22:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1058",
+  "customer_id": "CU-058",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "300.00",
+    "quantity": 1
+   }
+  ],
+  "total": "300.00",
+  "status": "delivered",
+  "placed_at": "2026-12-14T15:25:00+05:30",
+  "promised_at": "2026-12-14T16:05:00+05:30",
+  "delivered_at": "2026-12-14T16:05:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1059",
+  "customer_id": "CU-059",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Hyderabadi Biryani",
+    "unit_price": "340.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Double Ka Meetha",
+    "unit_price": "110.00",
+    "quantity": 1
+   }
+  ],
+  "total": "450.00",
+  "status": "delivered",
+  "placed_at": "2026-12-19T18:44:00+05:30",
+  "promised_at": "2026-12-19T19:24:00+05:30",
+  "delivered_at": "2026-12-19T19:27:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1060",
+  "customer_id": "CU-060",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Executive Thali",
+    "unit_price": "260.00",
+    "quantity": 1
+   }
+  ],
+  "total": "260.00",
+  "status": "delivered",
+  "placed_at": "2026-12-02T13:27:00+05:30",
+  "promised_at": "2026-12-02T14:07:00+05:30",
+  "delivered_at": "2026-12-02T14:02:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": true,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1061",
+  "customer_id": "CU-061",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Chicken Biryani",
+    "unit_price": "450.00",
+    "quantity": 1
+   }
+  ],
+  "total": "450.00",
+  "status": "delivered",
+  "placed_at": "2026-12-03T15:05:00+05:30",
+  "promised_at": "2026-12-03T15:45:00+05:30",
+  "delivered_at": "2026-12-03T15:45:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1062",
+  "customer_id": "CU-062",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "200.00",
+    "quantity": 1
+   }
+  ],
+  "total": "200.00",
+  "status": "delivered",
+  "placed_at": "2026-12-04T18:00:00+05:30",
+  "promised_at": "2026-12-04T18:40:00+05:30",
+  "delivered_at": "2026-12-04T18:43:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1063",
+  "customer_id": "CU-063",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Pizza",
+    "unit_price": "280.00",
+    "quantity": 1
+   }
+  ],
+  "total": "280.00",
+  "status": "delivered",
+  "placed_at": "2026-12-09T20:08:00+05:30",
+  "promised_at": "2026-12-09T20:48:00+05:30",
+  "delivered_at": "2026-12-09T20:43:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": [
+   {
+    "item_id": null,
+    "amount": "280.00"
+   }
+  ]
+ },
+ {
+  "order_id": "FD-1064",
+  "customer_id": "CU-064",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Biryani",
+    "unit_price": "290.00",
+    "quantity": 1
+   }
+  ],
+  "total": "290.00",
+  "status": "delivered",
+  "placed_at": "2026-12-04T13:16:00+05:30",
+  "promised_at": "2026-12-04T13:56:00+05:30",
+  "delivered_at": "2026-12-04T13:51:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1065",
+  "customer_id": "CU-065",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "320.00",
+    "quantity": 1
+   }
+  ],
+  "total": "320.00",
+  "status": "delivered",
+  "placed_at": "2026-12-10T15:33:00+05:30",
+  "promised_at": "2026-12-10T16:13:00+05:30",
+  "delivered_at": "2026-12-10T17:23:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1066",
+  "customer_id": "CU-066",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "200.00",
+    "quantity": 1
+   }
+  ],
+  "total": "200.00",
+  "status": "delivered",
+  "placed_at": "2026-12-15T19:43:00+05:30",
+  "promised_at": "2026-12-15T20:23:00+05:30",
+  "delivered_at": "2026-12-15T20:23:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1067",
+  "customer_id": "CU-067",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "350.00",
+    "quantity": 1
+   }
+  ],
+  "total": "350.00",
+  "status": "delivered",
+  "placed_at": "2026-12-01T15:02:00+05:30",
+  "promised_at": "2026-12-01T15:42:00+05:30",
+  "delivered_at": "2026-12-01T16:00:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1068",
+  "customer_id": "CU-068",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Rasmalai",
+    "unit_price": "110.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Thali",
+    "unit_price": "250.00",
+    "quantity": 1
+   }
+  ],
+  "total": "360.00",
+  "status": "delivered",
+  "placed_at": "2026-12-18T14:32:00+05:30",
+  "promised_at": "2026-12-18T15:12:00+05:30",
+  "delivered_at": "2026-12-18T15:20:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1069",
+  "customer_id": "CU-069",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Sushi Platter",
+    "unit_price": "899.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Miso Soup",
+    "unit_price": "180.00",
+    "quantity": 1
+   }
+  ],
+  "total": "1079.00",
+  "status": "delivered",
+  "placed_at": "2026-12-04T17:42:00+05:30",
+  "promised_at": "2026-12-04T18:22:00+05:30",
+  "delivered_at": "2026-12-04T18:30:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1070",
+  "customer_id": "CU-070",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Hakka Noodles",
+    "unit_price": "200.00",
+    "quantity": 1
+   }
+  ],
+  "total": "200.00",
+  "status": "delivered",
+  "placed_at": "2026-12-17T15:44:00+05:30",
+  "promised_at": "2026-12-17T16:24:00+05:30",
+  "delivered_at": "2026-12-17T16:24:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1071",
+  "customer_id": "CU-071",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Pasta Arrabiata",
+    "unit_price": "270.00",
+    "quantity": 1
+   }
+  ],
+  "total": "270.00",
+  "status": "delivered",
+  "placed_at": "2026-12-07T13:25:00+05:30",
+  "promised_at": "2026-12-07T14:05:00+05:30",
+  "delivered_at": "2026-12-07T14:08:00+05:30",
+  "otp_verified": true,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1072",
+  "customer_id": "CU-072",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Coffee",
+    "unit_price": "110.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Muffin",
+    "unit_price": "90.00",
+    "quantity": 1
+   }
+  ],
+  "total": "200.00",
+  "status": "delivered",
+  "placed_at": "2026-12-01T12:40:00+05:30",
+  "promised_at": "2026-12-01T13:20:00+05:30",
+  "delivered_at": "2026-12-01T13:23:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1073",
+  "customer_id": "CU-073",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Sweet Corn Soup",
+    "unit_price": "120.00",
+    "quantity": 1
+   }
+  ],
+  "total": "120.00",
+  "status": "delivered",
+  "placed_at": "2026-12-02T12:42:00+05:30",
+  "promised_at": "2026-12-02T13:22:00+05:30",
+  "delivered_at": "2026-12-02T13:30:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1074",
+  "customer_id": "CU-074",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Farmhouse Pizza",
+    "unit_price": "429.00",
+    "quantity": 1
+   }
+  ],
+  "total": "429.00",
+  "status": "delivered",
+  "placed_at": "2026-12-20T14:44:00+05:30",
+  "promised_at": "2026-12-20T15:24:00+05:30",
+  "delivered_at": "2026-12-20T15:27:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1075",
+  "customer_id": "CU-075",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Egg Roll",
+    "unit_price": "95.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Chicken Roll",
+    "unit_price": "140.00",
+    "quantity": 1
+   }
+  ],
+  "total": "235.00",
+  "status": "delivered",
+  "placed_at": "2026-12-06T13:17:00+05:30",
+  "promised_at": "2026-12-06T13:57:00+05:30",
+  "delivered_at": "2026-12-06T14:05:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1076",
+  "customer_id": "CU-076",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Chicken Biryani",
+    "unit_price": "320.00",
+    "quantity": 1
+   }
+  ],
+  "total": "320.00",
+  "status": "delivered",
+  "placed_at": "2026-12-09T16:21:00+05:30",
+  "promised_at": "2026-12-09T17:01:00+05:30",
+  "delivered_at": "2026-12-09T17:04:00+05:30",
+  "otp_verified": true,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1077",
+  "customer_id": "CU-077",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Chole Bhature",
+    "unit_price": "160.00",
+    "quantity": 1
+   }
+  ],
+  "total": "160.00",
+  "status": "delivered",
+  "placed_at": "2026-12-10T14:22:00+05:30",
+  "promised_at": "2026-12-10T15:02:00+05:30",
+  "delivered_at": "2026-12-10T15:02:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1078",
+  "customer_id": "CU-078",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Sambar Vada",
+    "unit_price": "100.00",
+    "quantity": 1
+   }
+  ],
+  "total": "100.00",
+  "status": "delivered",
+  "placed_at": "2026-12-13T12:30:00+05:30",
+  "promised_at": "2026-12-13T13:10:00+05:30",
+  "delivered_at": "2026-12-13T13:13:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1079",
+  "customer_id": "CU-079",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Masala Dosa",
+    "unit_price": "130.00",
+    "quantity": 2
+   },
+   {
+    "item_id": "I2",
+    "name": "Filter Coffee",
+    "unit_price": "50.00",
+    "quantity": 1
+   }
+  ],
+  "total": "310.00",
+  "status": "delivered",
+  "placed_at": "2026-12-07T14:32:00+05:30",
+  "promised_at": "2026-12-07T15:12:00+05:30",
+  "delivered_at": "2026-12-07T15:07:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1080",
+  "customer_id": "CU-080",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Fries",
+    "unit_price": "99.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Burger",
+    "unit_price": "159.00",
+    "quantity": 1
+   }
+  ],
+  "total": "258.00",
+  "status": "delivered",
+  "placed_at": "2026-12-03T13:25:00+05:30",
+  "promised_at": "2026-12-03T14:05:00+05:30",
+  "delivered_at": "2026-12-03T14:00:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1081",
+  "customer_id": "CU-081",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Fries",
+    "unit_price": "110.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Wrap",
+    "unit_price": "190.00",
+    "quantity": 1
+   }
+  ],
+  "total": "300.00",
+  "status": "delivered",
+  "placed_at": "2026-12-10T15:40:00+05:30",
+  "promised_at": "2026-12-10T16:20:00+05:30",
+  "delivered_at": "2026-12-10T16:20:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1082",
+  "customer_id": "CU-082",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Grill Platter",
+    "unit_price": "680.00",
+    "quantity": 1
+   }
+  ],
+  "total": "680.00",
+  "status": "delivered",
+  "placed_at": "2026-12-17T13:42:00+05:30",
+  "promised_at": "2026-12-17T14:22:00+05:30",
+  "delivered_at": "2026-12-17T14:30:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1083",
+  "customer_id": "CU-083",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Chicken Burger",
+    "unit_price": "210.00",
+    "quantity": 1
+   }
+  ],
+  "total": "210.00",
+  "status": "delivered",
+  "placed_at": "2026-12-05T15:46:00+05:30",
+  "promised_at": "2026-12-05T16:26:00+05:30",
+  "delivered_at": "2026-12-05T16:26:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1084",
+  "customer_id": "CU-084",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Veg Pulao",
+    "unit_price": "210.00",
+    "quantity": 1
+   }
+  ],
+  "total": "210.00",
+  "status": "delivered",
+  "placed_at": "2026-12-14T19:08:00+05:30",
+  "promised_at": "2026-12-14T19:48:00+05:30",
+  "delivered_at": "2026-12-14T19:43:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1085",
+  "customer_id": "CU-085",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Biryani",
+    "unit_price": "360.00",
+    "quantity": 1
+   }
+  ],
+  "total": "360.00",
+  "status": "delivered",
+  "placed_at": "2026-12-08T12:01:00+05:30",
+  "promised_at": "2026-12-08T12:41:00+05:30",
+  "delivered_at": "2026-12-08T12:36:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": [
+   {
+    "item_id": null,
+    "amount": "360.00"
+   }
+  ]
+ },
+ {
+  "order_id": "FD-1086",
+  "customer_id": "CU-086",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Jalebi",
+    "unit_price": "80.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Thali",
+    "unit_price": "200.00",
+    "quantity": 1
+   }
+  ],
+  "total": "280.00",
+  "status": "delivered",
+  "placed_at": "2026-12-12T12:24:00+05:30",
+  "promised_at": "2026-12-12T13:04:00+05:30",
+  "delivered_at": "2026-12-12T13:12:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1087",
+  "customer_id": "CU-086",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "199.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Jalebi",
+    "unit_price": "80.00",
+    "quantity": 1
+   }
+  ],
+  "total": "279.00",
+  "status": "delivered",
+  "placed_at": "2026-12-12T07:24:00+05:30",
+  "promised_at": "2026-12-12T08:04:00+05:30",
+  "delivered_at": "2026-12-12T08:04:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1088",
+  "customer_id": "CU-087",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Veggie Pizza",
+    "unit_price": "349.00",
+    "quantity": 1
+   }
+  ],
+  "total": "349.00",
+  "status": "delivered",
+  "placed_at": "2026-12-18T14:31:00+05:30",
+  "promised_at": "2026-12-18T15:11:00+05:30",
+  "delivered_at": "2026-12-18T15:14:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1089",
+  "customer_id": "CU-088",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Fried Rice",
+    "unit_price": "200.00",
+    "quantity": 1
+   }
+  ],
+  "total": "200.00",
+  "status": "delivered",
+  "placed_at": "2026-12-03T19:57:00+05:30",
+  "promised_at": "2026-12-03T20:37:00+05:30",
+  "delivered_at": "2026-12-03T20:32:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1090",
+  "customer_id": "CU-089",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Veg Sandwich",
+    "unit_price": "90.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Cold Coffee",
+    "unit_price": "140.00",
+    "quantity": 1
+   }
+  ],
+  "total": "230.00",
+  "status": "delivered",
+  "placed_at": "2026-12-16T15:51:00+05:30",
+  "promised_at": "2026-12-16T16:31:00+05:30",
+  "delivered_at": "2026-12-16T16:26:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1091",
+  "customer_id": "CU-090",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Veg Thali",
+    "unit_price": "210.00",
+    "quantity": 1
+   }
+  ],
+  "total": "210.00",
+  "status": "delivered",
+  "placed_at": "2026-12-07T14:47:00+05:30",
+  "promised_at": "2026-12-07T15:27:00+05:30",
+  "delivered_at": "2026-12-07T15:35:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1092",
+  "customer_id": "CU-091",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Raita",
+    "unit_price": "60.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Biryani",
+    "unit_price": "260.00",
+    "quantity": 1
+   }
+  ],
+  "total": "320.00",
+  "status": "delivered",
+  "placed_at": "2026-12-03T18:58:00+05:30",
+  "promised_at": "2026-12-03T19:38:00+05:30",
+  "delivered_at": "2026-12-03T19:41:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1093",
+  "customer_id": "CU-092",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "260.00",
+    "quantity": 1
+   }
+  ],
+  "total": "260.00",
+  "status": "delivered",
+  "placed_at": "2026-12-07T12:38:00+05:30",
+  "promised_at": "2026-12-07T13:18:00+05:30",
+  "delivered_at": "2026-12-07T13:18:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1094",
+  "customer_id": "CU-092",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "199.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Jalebi",
+    "unit_price": "80.00",
+    "quantity": 1
+   }
+  ],
+  "total": "279.00",
+  "status": "delivered",
+  "placed_at": "2026-12-07T07:38:00+05:30",
+  "promised_at": "2026-12-07T08:18:00+05:30",
+  "delivered_at": "2026-12-07T08:18:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1095",
+  "customer_id": "CU-093",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "260.00",
+    "quantity": 1
+   }
+  ],
+  "total": "260.00",
+  "status": "delivered",
+  "placed_at": "2026-12-20T20:08:00+05:30",
+  "promised_at": "2026-12-20T20:48:00+05:30",
+  "delivered_at": "2026-12-20T22:03:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1096",
+  "customer_id": "CU-094",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Pineapple Cake",
+    "unit_price": "550.00",
+    "quantity": 1
+   }
+  ],
+  "total": "550.00",
+  "status": "delivered",
+  "placed_at": "2026-12-16T15:43:00+05:30",
+  "promised_at": "2026-12-16T16:23:00+05:30",
+  "delivered_at": "2026-12-16T16:18:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1097",
+  "customer_id": "CU-994",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "390.00",
+    "quantity": 1
+   }
+  ],
+  "total": "390.00",
+  "status": "delivered",
+  "placed_at": "2026-12-10T19:18:00+05:30",
+  "promised_at": "2026-12-10T19:58:00+05:30",
+  "delivered_at": "2026-12-10T20:06:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1098",
+  "customer_id": "CU-096",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Chicken Fried Rice",
+    "unit_price": "250.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Coke 500ml",
+    "unit_price": "50.00",
+    "quantity": 1
+   }
+  ],
+  "total": "300.00",
+  "status": "delivered",
+  "placed_at": "2026-12-04T19:12:00+05:30",
+  "promised_at": "2026-12-04T19:52:00+05:30",
+  "delivered_at": "2026-12-04T19:55:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1099",
+  "customer_id": "CU-097",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Steamed Momos",
+    "unit_price": "140.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Hot and Sour Soup",
+    "unit_price": "110.00",
+    "quantity": 1
+   }
+  ],
+  "total": "250.00",
+  "status": "delivered",
+  "placed_at": "2026-12-01T15:29:00+05:30",
+  "promised_at": "2026-12-01T16:09:00+05:30",
+  "delivered_at": "2026-12-01T16:04:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1100",
+  "customer_id": "CU-098",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "900.00",
+    "quantity": 1
+   }
+  ],
+  "total": "900.00",
+  "status": "delivered",
+  "placed_at": "2026-12-09T17:13:00+05:30",
+  "promised_at": "2026-12-09T17:53:00+05:30",
+  "delivered_at": "2026-12-09T18:28:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1101",
+  "customer_id": "CU-099",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "800.00",
+    "quantity": 1
+   }
+  ],
+  "total": "800.00",
+  "status": "delivered",
+  "placed_at": "2026-12-03T13:47:00+05:30",
+  "promised_at": "2026-12-03T14:27:00+05:30",
+  "delivered_at": "2026-12-03T15:57:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1102",
+  "customer_id": "CU-100",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Mutton Biryani",
+    "unit_price": "420.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Mirchi Ka Salan",
+    "unit_price": "80.00",
+    "quantity": 1
+   }
+  ],
+  "total": "500.00",
+  "status": "delivered",
+  "placed_at": "2026-12-20T19:17:00+05:30",
+  "promised_at": "2026-12-20T19:57:00+05:30",
+  "delivered_at": "2026-12-20T19:52:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1103",
+  "customer_id": "CU-101",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Veg Biryani",
+    "unit_price": "220.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Boondi Raita",
+    "unit_price": "60.00",
+    "quantity": 1
+   }
+  ],
+  "total": "280.00",
+  "status": "delivered",
+  "placed_at": "2026-12-16T18:25:00+05:30",
+  "promised_at": "2026-12-16T19:05:00+05:30",
+  "delivered_at": "2026-12-16T19:00:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1104",
+  "customer_id": "CU-102",
+  "restaurant": "Tandoor House",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Idli Vada Combo",
+    "unit_price": "120.00",
+    "quantity": 1
+   }
+  ],
+  "total": "120.00",
+  "status": "delivered",
+  "placed_at": "2026-12-16T18:25:00+05:30",
+  "promised_at": "2026-12-16T19:05:00+05:30",
+  "delivered_at": "2026-12-16T19:08:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1105",
+  "customer_id": "CU-103",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "450.00",
+    "quantity": 1
+   }
+  ],
+  "total": "450.00",
+  "status": "out_for_delivery",
+  "placed_at": "2026-12-12T17:20:00+05:30",
+  "promised_at": "2026-12-12T18:00:00+05:30",
+  "delivered_at": null,
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1106",
+  "customer_id": "CU-104",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Chicken 65",
+    "unit_price": "300.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Jeera Rice",
+    "unit_price": "160.00",
+    "quantity": 1
+   }
+  ],
+  "total": "460.00",
+  "status": "delivered",
+  "placed_at": "2026-12-01T16:48:00+05:30",
+  "promised_at": "2026-12-01T17:28:00+05:30",
+  "delivered_at": "2026-12-01T17:31:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1107",
+  "customer_id": "CU-105",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Kadai Chicken",
+    "unit_price": "340.00",
+    "quantity": 1
+   }
+  ],
+  "total": "340.00",
+  "status": "delivered",
+  "placed_at": "2026-12-07T11:57:00+05:30",
+  "promised_at": "2026-12-07T12:37:00+05:30",
+  "delivered_at": "2026-12-07T12:40:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1108",
+  "customer_id": "CU-106",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "400.00",
+    "quantity": 1
+   }
+  ],
+  "total": "400.00",
+  "status": "delivered",
+  "placed_at": "2026-12-03T17:24:00+05:30",
+  "promised_at": "2026-12-03T18:04:00+05:30",
+  "delivered_at": "2026-12-03T18:34:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1109",
+  "customer_id": "CU-107",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Margherita Pizza",
+    "unit_price": "299.00",
+    "quantity": 2
+   },
+   {
+    "item_id": "I2",
+    "name": "Garlic Bread",
+    "unit_price": "129.00",
+    "quantity": 1
+   }
+  ],
+  "total": "727.00",
+  "status": "delivered",
+  "placed_at": "2026-12-09T11:17:00+05:30",
+  "promised_at": "2026-12-09T11:57:00+05:30",
+  "delivered_at": "2026-12-09T11:52:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1110",
+  "customer_id": "CU-108",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Butter Chicken",
+    "unit_price": "380.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Naan",
+    "unit_price": "45.00",
+    "quantity": 2
+   }
+  ],
+  "total": "470.00",
+  "status": "delivered",
+  "placed_at": "2026-12-10T13:15:00+05:30",
+  "promised_at": "2026-12-10T13:55:00+05:30",
+  "delivered_at": "2026-12-10T13:58:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1111",
+  "customer_id": "CU-109",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "275.00",
+    "quantity": 1
+   }
+  ],
+  "total": "275.00",
+  "status": "delivered",
+  "placed_at": "2026-12-11T14:49:00+05:30",
+  "promised_at": "2026-12-11T15:29:00+05:30",
+  "delivered_at": "2026-12-11T15:32:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1112",
+  "customer_id": "CU-110",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Samosa",
+    "unit_price": "30.00",
+    "quantity": 3
+   },
+   {
+    "item_id": "I2",
+    "name": "Masala Chai",
+    "unit_price": "70.00",
+    "quantity": 1
+   }
+  ],
+  "total": "160.00",
+  "status": "delivered",
+  "placed_at": "2026-12-13T19:35:00+05:30",
+  "promised_at": "2026-12-13T20:15:00+05:30",
+  "delivered_at": "2026-12-13T20:15:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1113",
+  "customer_id": "CU-111",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Pasta Alfredo",
+    "unit_price": "280.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Chocolate Brownie",
+    "unit_price": "150.00",
+    "quantity": 1
+   }
+  ],
+  "total": "430.00",
+  "status": "delivered",
+  "placed_at": "2026-12-14T18:39:00+05:30",
+  "promised_at": "2026-12-14T19:19:00+05:30",
+  "delivered_at": "2026-12-14T19:19:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1114",
+  "customer_id": "CU-112",
+  "restaurant": "Wok Express",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Butter Naan",
+    "unit_price": "55.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Paneer",
+    "unit_price": "260.00",
+    "quantity": 1
+   }
+  ],
+  "total": "315.00",
+  "status": "delivered",
+  "placed_at": "2026-12-02T19:08:00+05:30",
+  "promised_at": "2026-12-02T19:48:00+05:30",
+  "delivered_at": "2026-12-02T19:48:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1115",
+  "customer_id": "CU-113",
+  "restaurant": "Dosa Corner",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Meal Combo",
+    "unit_price": "650.00",
+    "quantity": 1
+   }
+  ],
+  "total": "650.00",
+  "status": "delivered",
+  "placed_at": "2026-12-11T15:19:00+05:30",
+  "promised_at": "2026-12-11T15:59:00+05:30",
+  "delivered_at": "2026-12-11T16:49:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1116",
+  "customer_id": "CU-114",
+  "restaurant": "Spice Route",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Veg Fried Rice",
+    "unit_price": "180.00",
+    "quantity": 1
+   },
+   {
+    "item_id": "I2",
+    "name": "Manchurian",
+    "unit_price": "190.00",
+    "quantity": 1
+   }
+  ],
+  "total": "370.00",
+  "status": "delivered",
+  "placed_at": "2026-12-08T15:30:00+05:30",
+  "promised_at": "2026-12-08T16:10:00+05:30",
+  "delivered_at": "2026-12-08T16:18:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": false,
+  "refunds": []
+ },
+ {
+  "order_id": "FD-1117",
+  "customer_id": "CU-115",
+  "restaurant": "Pizza Yard",
+  "items": [
+   {
+    "item_id": "I1",
+    "name": "Dosa Platter",
+    "unit_price": "240.00",
+    "quantity": 1
+   }
+  ],
+  "total": "240.00",
+  "status": "delivered",
+  "placed_at": "2026-12-06T12:13:00+05:30",
+  "promised_at": "2026-12-06T12:53:00+05:30",
+  "delivered_at": "2026-12-06T13:01:00+05:30",
+  "otp_verified": false,
+  "delivery_photo": true,
+  "refunds": []
+ }
+]
